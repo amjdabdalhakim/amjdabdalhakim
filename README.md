@@ -31,7 +31,6 @@ Version Ctrl   : GitHub (web interface — learning Git CLI next)
 ## 🏆 Achievement
 🥈 2nd Place – HASTI Creative Projects Olympics (2026), for a team project
 on cleaning solar panels and improving their efficiency.
-📐 IYMC Qualification Round
 
 ## 🎮 Projects
 
