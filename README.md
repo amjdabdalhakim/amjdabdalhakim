@@ -39,7 +39,7 @@ on cleaning solar panels and improving their efficiency.
 | ----------------- | ---------------- | ------------------------------------------ |
 | Straight Fishing  | Python · Pygame  | ✅ Playable: needs simple add-ons and fixes |
 | Jump Once & Twice | Godot            | ⏳ In the first stages                      |
-| Electro Hokey     | Rust · Macroquad | ⏳ In my to-do list                         |
+| Electro Hockey     | Rust · Macroquad | ⏳ In my to-do list                         |
 
 ### 📫 Let's Connect!
 I'm open to collaboration, volunteering in IT, or just chatting with
