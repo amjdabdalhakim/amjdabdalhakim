@@ -1,63 +1,49 @@
-# 👋 Hi, I'm Amjad Abdulhakim Al-Masoudi
+👋 Hi, I'm Amjd Abdulhakim Al-Masoudi
+Self-Taught Developer | Lifelong Learner
 
-**`Self-Taught Developer | Lifelong Learner`**
+🚀 About Me
+I'm a self-taught developer from Sana'a, Yemen, documenting my learning
+journey one step at a time. I learn best by building small, real projects,
+especially games and visual tools.
 
----
+🔭 Currently learning: Macroquad, Django, Kivy, and Blender 3D.
+🤖 Future goal: Machine Learning.
+🌱 Basics covered: Python, HTML, CSS, and JavaScript fundamentals.
+⚡ Fun fact: I turn coding practice into games whenever I can.
 
-### 🚀 About Me
+🧠 What I'm Focusing On Right Now
 
-I'm a self-taught developer documenting my ongoing learning journey — one step at a time. I love jumping into new tools and sticking with them until I build something real.
+| Area                  | Details                                                        |
+| --------------------- | -------------------------------------------------------------- |
+| Web Dev (Django)      | Working through the official Django tutorial step by step.     |
+| App Dev (Kivy)        | Exploring Python-based mobile and desktop app development.     |
+| 3D Modeling (Blender) | Learning 3D design for future game and visualization projects. |
 
-- 🔭 **Currently learning**: Django (still going through the tutorial), Kivy, and Blender 3D.
-- 🤖 **Future goal**: Machine Learning — planning to start in 1–2 months.
-- 🌱 **Basics covered**: Python, plus HTML / CSS / JavaScript fundamentals.
-- 🏆 **2026 highlight**: 2nd place at HASTI Creative Projects Olympics.
-- ⚡ **Fun fact**: I learn best by building small games and visual projects!
+🛠️ Tech Stack (so far)
 
----
+Languages    : Python · Rust(learning) · JavaScript (basics) · HTML · CSS
+Frameworks : Macroquad(learning) · Django (learning) · Kivy (learning) · Pygame
+Hardware      : Arduino · PC maintenance and troubleshooting
+3D Tools        : Blender 3D
+IDEs / Editors: PyCharm · Pyramide (Android Python IDE)
+Version Ctrl   : GitHub (web interface — learning Git CLI next)
 
-### 🧠 What I'm Focusing On Right Now
+🏆 Achievement
+🥈 2nd Place – HASTI Creative Projects Olympics (2026), for a team project
+on cleaning solar panels and improving their efficiency.
+📐 IYMC Qualification Round
 
-| Area | Details |
-|------|---------|
-| **Web Dev (Django)** | Working through the official Django tutorial step by step. |
-| **App Dev (Kivy)** | Exploring Python-based mobile/desktop app development. |
-| **3D Modeling (Blender)** | Learning 3D design to support future game or visualization projects. |
+🎮 Projects
 
----
+| Project           | Tech Stack       | Status                                     |
+| ----------------- | ---------------- | ------------------------------------------ |
+| Straight Fishing  | Python · Pygame  | ✅ Playable: needs simple add-ons and fixes |
+| Jump Once & Twice | Godot            | ⏳ In the first stages                      |
+| Electro Hokey     | Rust · Macroquad | ⏳ In my to-do list                         |
 
-### 🛠️ Tech Stack (so far)
+📫 Let's Connect!
+I'm open to collaboration, volunteering in IT, or just chatting with
+fellow learners.
 
-```text
-Languages     : Python · JavaScript (basics) · HTML · CSS
-Frameworks    : Django (learning) · Kivy (learning)
-3D Tools      : Blender 3D
-IDEs / Editors: PyCharm (rarely) · Pyramide (Android Python IDE)
-Version Ctrl  : GitHub (web interface — I don't use Git CLI yet)
-```
-
----
-
-### 🏆 Achievement
-
-- 🥈 **2nd Place** – HASTI Creative Projects Olympics (2026).
-
----
-
-### 🎮 Upcoming Projects (Planned)
-
-I use game-making to make coding more fun. Here's what I'm planning:
-
-| Project | Tech Stack | Status |
-|---------|------------|--------|
-| **Straight Catch** (game) | Pygame | 🚧 In planning / soon |
-| **Jump Once & Twice** (game) | Godot | ⏳ On my to-do list |
-
----
-
-### 📫 Let's Connect!
-
-I'm open to collaboration, volunteering, or just chatting with fellow learners.
-
-- 📧 **Email**: [amjdabdalhakim@gmail.com](mailto:amjdabdalhakim@gmail.com)
-- 🐙 **GitHub**: [github.com/amjdabdalhakim](https://github.com/amjdabdalhakim)
+📧 Email: amjdabdalhakim@gmail.com
+🐙 GitHub: github.com/amjdabdalhakim
